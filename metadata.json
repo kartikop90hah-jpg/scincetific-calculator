@@ -1,0 +1,6 @@
+{
+  "name": "Axiom Scientific",
+  "description": "Precision scientific calculator with trigonometric functions, unit circle visualization, and multi-category unit conversions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
